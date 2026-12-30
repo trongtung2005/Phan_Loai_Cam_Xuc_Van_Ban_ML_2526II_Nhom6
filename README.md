@@ -2,6 +2,19 @@
 
 Đề tài tập trung nghiên cứu, triển khai thực nghiệm và đánh giá đối chứng hiệu năng của 05 mô hình Học máy truyền thống và Học sâu trong bài toán phân loại đa nhãn trên tập dữ liệu biểu đạt 28 sắc thái cảm xúc GoEmotions của Google.
 
+## Thông Tin Chung
+* **Học phần:** Học máy
+* **Mã học phần:** PHY3638
+* **Học kỳ:** Học kỳ 2 - Năm học 2025 - 2026
+* **Nhóm thực hiện:** Nhóm 6
+* **Thành viên nhóm:**
+  1. Nguyễn Doãn Bình - MSV: 23001582
+  2. Phan Thành Đạt - MSV: 23001595
+  3. Tô Quang Hân - MSV: 23001605
+  4. Nguyễn Trọng Tùng - MSV: 23001638
+
+---
+
 Slide canva nhóm 6: https://canva.link/w24w1erhkvcqcl5
 
 Dataset: https://www.kaggle.com/datasets/shivamb/go-emotions-google-emotions-dataset/data
