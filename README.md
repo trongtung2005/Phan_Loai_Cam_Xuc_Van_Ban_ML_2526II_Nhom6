@@ -4,6 +4,7 @@
 
 ## Thông Tin Chung
 * **Học phần:** Học máy
+* **Giảng viên:** TS. Nguyễn Tiến Cường và CN. Vi Anh Quân
 * **Mã học phần:** PHY3638
 * **Học kỳ:** Học kỳ 2 - Năm học 2025 - 2026
 * **Nhóm thực hiện:** Nhóm 6
